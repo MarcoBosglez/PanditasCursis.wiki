@@ -1,32 +1,35 @@
-# PanditasCursis PMO
-Drive: https://drive.google.com/drive/folders/1qiDxwoTDZPgY8nU6aMVXfULxl6SCcuDv?usp=sharing
+<p align="center">
+    <img src="https://i.imgur.com/mzEOWVx.png">
+</p>
 
-![panditascursis_logo](https://i.imgur.com/mzEOWVx.png)
 
-Visión
+# Visión
 
 La visión de nuestra Oficina de Planeación de Proyectos es brindar mentoría, capacitar y asistir al departamento de operaciones asegurándonos de que las entregas se hagan en tiempo y forma, con los recursos necesarios y de una manera profesional.
 
 
-Misión
+# Misión
 
 La misión de nuestra Oficina de Planeación de Proyectos es manejar metodologías de gestión de proyectos con la finalidad de entregar proyectos satisfactorios.
 
 
-Valores
+# Valores
 
-- Ser funcionales: 
+## Ser funcionales
 Es decir, poder proveer el servicio ideal a los clientes.
 
-- Compromiso: 
+## Compromiso
 Buscamos el trabajo con excelencia, asegurando el cumplimiento de todos los acuerdos.
 
-- Respeto: 
+- Respeto
 Tratar a los clientes con respeto y honestidad es uno de los pilares de nuestra Oficina.
 
-- Efectividad: 
+## Efectividad: 
 Realizar el servicio de la mejor manera posible, para la satisfacción del cliente.
 
-- Transparencia: 
+## Transparencia
 Ser claros en relación a los servicios ofrecidos, la manera en que son desarrollados. Manteniendo siempre una buena comunicación con el cliente.
 
+
+# Links
+- Drive: https://drive.google.com/drive/folders/1qiDxwoTDZPgY8nU6aMVXfULxl6SCcuDv?usp=sharing
