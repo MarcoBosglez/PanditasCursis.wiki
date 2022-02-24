@@ -18,8 +18,8 @@ Plataforma dedicada para el trabajo colaborativo en los documentos de planeació
 
 Link: Planeación de Sistemas Drive
 
-Process Methodology
-Dashboarding
-Portfolio Reports
-Program Reports
-Project Reports
+Process Methodology  
+Dashboarding  
+Portfolio Reports  
+Program Reports  
+Project Reports  
