@@ -1,1 +1,1 @@
-Misión
+La misión de nuestra Oficina de Planeación de Proyectos es manejar metodologías de gestión de proyectos con la finalidad de entregar proyectos satisfactorios.
