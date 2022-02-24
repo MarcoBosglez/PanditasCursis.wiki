@@ -1,6 +1,6 @@
 A continuación se enlistan los procesos, como los llevaremos a cabo, responsables y entregables en caso de que existan.
 
-Iniciación
+**Iniciación**
 
 Select project manager - Marco Antonio Bosquez González  
 Seleccionamos al miembro del equipo que cuenta con mayor experiencia previa en el manejo de proyectos
@@ -75,9 +75,10 @@ Nos permitirá verificar el proceso de avance del proyecto durante todo el desar
 
 Hold kick-off meeting - Todos los miembros del equipo  
 Se sostendrá una reunión entre el cliente y los miembros del equipo donde se explicarán los objetivos del proyecto.
+  
+  
 
-
-Executing
+**Executing  **
 
 Execute the PM plan - Todos los miembros  
 De acuerdo al plan generado por el project manager, arrancaremos con el proyecto.
@@ -135,9 +136,9 @@ Reportar acerca de los errores que han ocurrido para tener un registro de cómo 
 
 Report on performance - Marco Antonio Bosquez González /Christian González  
 En esta fase del proceso, se realizarán los reportes de funcionamiento durante la fase de desarrollo del producto
-
-
-Closing
+  
+  
+**Closing**  
 
 Confirm work is done to requirements - Todos los miembros del equipo  
 Una vez finalizado el trabajo, revisaremos si este cumple todos los requisitos estipulados al inicio del proyecto.
