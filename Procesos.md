@@ -2,7 +2,9 @@ A continuación se enlistan los procesos, como los llevaremos a cabo, responsabl
 
 ## Iniciación
 
-### Select project manager - Marco Antonio Bosquez González
+###### Select project manager
+
+**Marco Antonio Bosquez González**
 
 Seleccionamos al miembro del equipo que cuenta con mayor experiencia previa en el manejo de proyectos
 
