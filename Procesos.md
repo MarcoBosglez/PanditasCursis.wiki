@@ -1,6 +1,6 @@
 A continuación se enlistan los procesos, como los llevaremos a cabo, responsables y entregables en caso de que existan.
 
-### Iniciación
+## Iniciación
 
 #### Select project manager
 
@@ -44,7 +44,7 @@ Marco Antonio Bosquez González
 
 Para este paso se desarrollará un documento en el cual el project manager organizará y destinará los recursos a las actividades correspondientes.
 
-### Procesos de planeación
+## Procesos de planeación
 
 #### Determine how you will do planning
 
@@ -145,7 +145,7 @@ Todos los miembros del equipo
 
 Se sostendrá una reunión entre el cliente y los miembros del equipo donde se explicarán los objetivos del proyecto.
 
-### Executing
+## Executing
 
 #### Execute the PM plan
 
@@ -193,7 +193,7 @@ Marco Antonio Bosquez González
 
  El project manager será el encargado de aprobar el trabajo realizado por el equipo.
 
-### Monitoring & Controlling
+## Monitoring & Controlling
 
 #### Measure according to the management plans
 
@@ -255,7 +255,7 @@ Marco Antonio Bosquez González /Christian González
 
 En esta fase del proceso, se realizarán los reportes de funcionamiento durante la fase de desarrollo del producto
 
-### Closing
+## Closing
 
 #### Confirm work is done to requirements
 
