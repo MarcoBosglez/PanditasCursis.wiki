@@ -2,7 +2,7 @@ A continuación se enlistan los procesos, como los llevaremos a cabo, responsabl
 
 ## Iniciación
 
-###### Select project manager
+##### Select project manager
 
 **Marco Antonio Bosquez González**
 
