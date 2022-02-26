@@ -1,23 +1,29 @@
 A continuación se enlistan los procesos, como los llevaremos a cabo, responsables y entregables en caso de que existan.
 
-**Iniciación**
+## Iniciación
 
-Select project manager - Marco Antonio Bosquez González  
+### Select project manager - Marco Antonio Bosquez González
+
 Seleccionamos al miembro del equipo que cuenta con mayor experiencia previa en el manejo de proyectos
 
-Divide large project into phases - Alejandro Hernandez Ramos  
+### Divide large project into phases - Alejandro Hernandez Ramos
+ 
 Para llevar un mejor control del proyecto, este será dividido en múltiples tareas de las cuales tendremos un registro de las que se han llevado a cabo y de las faltantes.
 
-Identify stakeholders - Bruno Passarette Santos  
+### Identify stakeholders - Bruno Passarette Santos
+
 Para identificar los stakeholders entablaremos conversaciones con el cliente, mediante las cuales se generarán historias de usuario, casos de uso, requerimientos entre otros más.
 
-Document business need - Bruno Passarette Santos/Marco Antonio Bosquez González  
+### Document business need - Bruno Passarette Santos/Marco Antonio Bosquez González
+
 De la mano del paso anterior, se documentará de manera general las necesidades del negocio. En base a estas se creará un plan.
 
-Determine project objectives - Todos los integrantes de la oficina  
+### Determine project objectives - Todos los integrantes de la oficina
+
 Una vez determinadas las necesidades del negocio, analizaremos y utilizaremos herramientas como lluvia de ideas para determinar los objetivos del proyecto en cuestión.
 
-Determine assumptions and constraints - Manuel Hernandez  
+### Determine assumptions and constraints - Manuel Hernandez
+
 Para lograr esto, nos basaremos en los objetivos del proyecto, será necesario determinar cuán largo es el proyecto y si se cuenta con el equipo necesario para llevarlo a cabo.
 
 Develop project charter - Marco Antonio Bosquez González  
@@ -25,7 +31,7 @@ Para este paso se desarrollará un documento en el cual el project manager organ
 
 
 
-Procesos de planeación  
+## Procesos de planeación  
 Determine how you will do planning - part of management plans
 
 Create project scope statement - Todos los integrantes de la oficina  
@@ -78,7 +84,7 @@ Se sostendrá una reunión entre el cliente y los miembros del equipo donde se e
   
   
 
-**Executing  **
+## Executing
 
 Execute the PM plan - Todos los miembros  
 De acuerdo al plan generado por el project manager, arrancaremos con el proyecto.
@@ -105,7 +111,7 @@ Use work authorization system - Marco Antonio Bosquez González
 	El project manager será el encargado de aprobar el trabajo realizado por el equipo.
 
 
-Monitoring & Controlling
+## Monitoring & Controlling
 
 Measure according to the management plans - Todos los miembros del equipo  
 Revisión periódica de los estándares de calidad verificando que se estén cumpliendo los KPIs.
@@ -138,7 +144,7 @@ Report on performance - Marco Antonio Bosquez González /Christian González
 En esta fase del proceso, se realizarán los reportes de funcionamiento durante la fase de desarrollo del producto
   
   
-**Closing**  
+## Closing
 
 Confirm work is done to requirements - Todos los miembros del equipo  
 Una vez finalizado el trabajo, revisaremos si este cumple todos los requisitos estipulados al inicio del proyecto.
