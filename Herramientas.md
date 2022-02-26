@@ -16,7 +16,7 @@ Link: aws-2.atlassian.net
 
 Aplicación que nos permite crear notas y editarlas en tiempo real con todos los miembros del equipo; cuenta plantillas para to-do’s entre otras más que nos serán de utilidad.
 
-#Drive  
+# Drive  
 
 Plataforma dedicada para el trabajo colaborativo en los documentos de planeación de la PMO. También puede ser utilizada para notas y compartir videos o grabaciones útiles para el proyecto.
 
